@@ -1,0 +1,27 @@
+*{margin: 0px;}
+
+
+
+.head{
+    display: flex;
+    justify-content: space-between;
+    color: rgb(238, 28, 200);
+
+
+}
+    .hero1{
+        display: flex;
+        justify-content: space-evenly;
+        background-color: aquamarine;
+        align-items: center;
+        padding: 64px;
+        line-height: 40px;
+    
+    }
+.hero1 h1{
+ font-size: 56px;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+button{
+    padding: 12px 24px;
+}
